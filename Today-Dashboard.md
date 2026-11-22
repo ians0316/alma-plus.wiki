@@ -1,0 +1,21 @@
+# Today Dashboard
+
+On Alma's **Overview** page, under your schedule:
+
+| Box | What it shows |
+|---|---|
+| **Due Today** | Alma assignments and your tasks due today |
+| **Due Tomorrow** | The same for tomorrow |
+| **Recently Updated Grades** | Grades from the last 3 days, with letter and % |
+| **New & Updated Assignments** | Assignments posted in the last 3 days (green **New**) and ones whose due date or name changed (orange **Updated**, e.g. "due Tue, Nov 17 → Thu, Nov 19") |
+
+Click any assignment to open Alma's popup. Click one of your tasks to open the task popup.
+
+If you use Alma's date arrows, the Due boxes follow the day you're looking at.
+
+## How "Updated" works
+Alma doesn't say when a teacher changes a due date, so Alma+ remembers the due dates it has seen (in your browser) and compares them each time you open Overview. Changes are caught from the moment you install or update.
+
+Grades and assignments are re-read at most every 15 minutes, so Overview stays fast.
+
+<img src="https://raw.githubusercontent.com/ians0316/alma-plus/main/layout/screenshots/dashboard.png" width="520" alt="Today dashboard">
