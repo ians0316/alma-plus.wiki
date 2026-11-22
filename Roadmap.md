@@ -1,6 +1,8 @@
 # Roadmap
 
-Where Alma+ is going. Every item links to its issue. Comment there or give it a 👍 to show you want it, and see [CONTRIBUTING](https://github.com/ians0316/alma-plus/blob/main/.github/CONTRIBUTING.md) if you'd like to build one.
+Where Alma+ is going. 📋 **See it as a board:** [Alma+ Roadmap project](https://github.com/users/ians0316/projects/3) (Todo, In Progress, Done).
+
+ Every item links to its issue. Comment there or give it a 👍 to show you want it, and see [CONTRIBUTING](https://github.com/ians0316/alma-plus/blob/main/.github/CONTRIBUTING.md) if you'd like to build one.
 
 ## ✅ Done
 | When | What shipped |
