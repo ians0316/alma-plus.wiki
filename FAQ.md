@@ -24,5 +24,11 @@ No, it's an estimate from Alma's letter grades on an unweighted 4.0 scale.
 **Does it work in Safari or Firefox?**
 No. Use Chrome, Edge, Brave or another Chromium browser.
 
+**Is the Grade Calculator exact?**
+It uses the same math as Alma, so it matches Alma's grade. Teachers can still change weights or curve, so treat it as an estimate.
+
+**Why does Alma+ want notification permission?**
+Only for the night-before reminder. Turn it off in the Alma+ menu if you don't want it.
+
 **How do I get new versions?**
 See [[Install and Update]]. Watch the repo (**Watch → Custom → Releases**) to get notified.

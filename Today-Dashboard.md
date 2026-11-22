@@ -18,4 +18,7 @@ Alma doesn't say when a teacher changes a due date, so Alma+ remembers the due d
 
 Grades and assignments are re-read at most every 15 minutes, so Overview stays fast.
 
+## Night-before reminder
+Every night at **8:00 PM** (change it in [[Settings]]), Chrome shows a notification of the Alma assignments and your tasks due tomorrow. Click it to open the To Do page. No notification if nothing is due, and none the next morning if your computer was asleep.
+
 <img src="https://raw.githubusercontent.com/ians0316/alma-plus/main/layout/screenshots/dashboard.png" width="520" alt="Today dashboard">

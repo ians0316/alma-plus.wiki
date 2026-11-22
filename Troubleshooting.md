@@ -12,6 +12,8 @@ Try this first for almost anything: go to `chrome://extensions`, click reload �
 | Grades or new assignments look old | They refresh every 15 minutes. Wait a bit and refresh. |
 | GPA box doesn't show | Open the Classes tab from the sidebar, in list view. |
 | A file won't upload | Files must be 25 MB or smaller. Put big files in Google Drive and use **Add from Drive**. |
+| No reminder notification | Press **Test** in the Alma+ menu. On a Mac, allow Chrome in **System Settings → Notifications → Google Chrome**. Chrome must be running at reminder time. |
+| Grade Calculator doesn't show | It appears under the Gradebook once the class has at least one grade. |
 | Tasks don't reach Notion or Google Calendar | Check **Send my tasks** is on, press **Sync now**, and make sure [[Alma Sync]] and its task bridge are set up. |
 
 Still stuck? [Open an issue](https://github.com/ians0316/alma-plus/issues) with what page you were on, what happened, and a screenshot (hide grades or anything private).

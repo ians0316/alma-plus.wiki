@@ -5,6 +5,7 @@ Where Alma+ is going. Every item links to its issue. Comment there or give it a 
 ## ✅ Done
 | When | What shipped |
 |---|---|
+| Nov 22, 2026 · **v2.14** | Night-before reminder (#3), Grade Calculator (#4), bug and idea forms |
 | Nov 22, 2026 · **v2.13** | New & Updated Assignments on the [[Today Dashboard]] |
 | Nov 21–22, 2026 · **v2.12** | Releases with a ready-to-load zip, cleaner folders, automatic checks, Apache 2.0 license |
 | Nov 19, 2026 | [[Class Tabs and GPA]]: Bulletin, Attendance and Gradebook tabs; fixes for the dashboard, paperclips and two-tab saves |
@@ -24,8 +25,6 @@ Good first issues, nice for new contributors.
 - [Add a Troubleshooting section to the README](https://github.com/ians0316/alma-plus/issues/15) (#15)
 
 ## 🛠️ Planned: medium features
-- [Reminder notification the night before](https://github.com/ians0316/alma-plus/issues/3) (#3)
-- [Grade calculator on the Gradebook tab](https://github.com/ians0316/alma-plus/issues/4) (#4)
 - [Auto backup of tasks](https://github.com/ians0316/alma-plus/issues/5) (#5)
 - [Pin important tasks to the top](https://github.com/ians0316/alma-plus/issues/7) (#7)
 - [This week view](https://github.com/ians0316/alma-plus/issues/8) (#8)

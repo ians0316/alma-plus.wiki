@@ -13,6 +13,21 @@ Each class page gets a row of tabs:
 ### Gradebook colors
 Green = A, light green = B, yellow = C, red = D or F. Click a box to open the assignment. You can pick a category, turn the colors off, or use **Add Assignment** to add your own task to the class.
 
+## Grade Calculator
+Scroll down on the **Gradebook** tab.
+
+1. **Next assignment's category:** like Unit Tests (30%).
+2. **Out of (points):** how many points it's worth, like 100.
+3. **Grade I want:** a letter, or **Custom %**.
+
+It shows the score you need, for example *"You need at least 42.2/100 (42.2%) to get A (90%)."* If the goal can't be reached with one assignment, it says so.
+
+Type a score in **What if I get** to see what your class grade would become.
+
+How it works: Alma's class grade is each category's score (points earned ÷ points possible) times its weight, divided by the total weight of categories with grades. The calculator uses the same math, so its numbers match Alma's. Classes with plain letters (A, B, C) use A 90 / B 80 / C 70 / D 60; classes that show + or − use the usual +/− scale. Classes without category weights use total points.
+
+> It's an estimate. Teachers can change weights or curve grades.
+
 ## GPA
 On the **Classes** tab, a box above the class list shows your GPA on an **unweighted 4.0 scale**, from the letter grades Alma shows:
 
