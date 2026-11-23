@@ -7,7 +7,7 @@ On Alma's **Overview** page, under your schedule:
 | **Due Today** | Alma assignments and your tasks due today |
 | **Due Tomorrow** | The same for tomorrow |
 | **Recently Updated Grades** | Grades from the last 3 days, with letter and % |
-| **New & Updated Assignments** | Assignments posted in the last 3 days (green **New**) and ones whose due date or name changed (orange **Updated**, e.g. "due Tue, Nov 17 → Thu, Nov 19") |
+| **New & Updated Assignments** | Assignments posted in the last 3 days (green **New**) and ones whose due date or name changed (orange **Updated**, e.g. "due Tue, Nov 17 → Thu, Nov 19"). Each row shows when it was last updated and its grade, if graded |
 
 Click any assignment to open Alma's popup. Click one of your tasks to open the task popup.
 
