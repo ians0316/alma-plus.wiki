@@ -7,6 +7,7 @@ Where Alma+ is going. 📋 **See it as a board:** [Alma+ Roadmap project](https:
 ## ✅ Done
 | When | What shipped |
 |---|---|
+| Nov 23, 2026 · **v2.15** | New grade alerts |
 | Nov 22, 2026 · **v2.14** | Night-before reminder (#3), Grade Calculator (#4), bug and idea forms |
 | Nov 22, 2026 · **v2.13** | New & Updated Assignments on the [[Today Dashboard]] |
 | Nov 21–22, 2026 · **v2.12** | Releases with a ready-to-load zip, cleaner folders, automatic checks, Apache 2.0 license |

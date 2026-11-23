@@ -13,7 +13,7 @@ Alma+ is a Chrome extension that adds handy features to Alma (`*.getalma.com`) f
 ## Features
 - [[Custom Tasks]]: add your own tasks next to Alma's assignments
 - [[Attached Files and Notes]]: files, links and notes on any assignment
-- [[Today Dashboard]]: Due Today, Due Tomorrow, grades, new or updated assignments, and the night-before reminder
+- [[Today Dashboard]]: Due Today, Due Tomorrow, grades, new or updated assignments, the night-before reminder, and new grade alerts
 - [[Calendar]]: colored dots, the official school calendar, Google Calendar and .ics
 - [[Class Tabs and GPA]]: Bulletin, Attendance and Gradebook tabs, the Grade Calculator, and your GPA
 - [[Around Alma]]: extra sidebar tabs, top bar search and mail, rounded corners

@@ -21,4 +21,7 @@ Grades and assignments are re-read at most every 15 minutes, so Overview stays f
 ## Night-before reminder
 Every night at **8:00 PM** (change it in [[Settings]]), Chrome shows a notification of the Alma assignments and your tasks due tomorrow. Click it to open the To Do page. No notification if nothing is due, and none the next morning if your computer was asleep.
 
+## New grade alerts
+When a teacher posts or changes a grade, Chrome shows a notification with the assignment, grade and points. Click it to open that class. Alma+ checks every 30 minutes while Chrome is open; the first check only remembers the grades you already have. Turn it off or press **Test** in [[Settings]].
+
 <img src="https://raw.githubusercontent.com/ians0316/alma-plus/main/layout/screenshots/dashboard.png" width="520" alt="Today dashboard">

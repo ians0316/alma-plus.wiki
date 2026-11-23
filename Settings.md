@@ -6,6 +6,7 @@ Click the **Alma+ icon** in Chrome's toolbar (pin it from the puzzle-piece menu 
 |---|---|
 | Today dashboard | Due Today, Due Tomorrow, Recently Updated Grades, and New & Updated Assignments on Overview |
 | Night-before reminder | A notification of what's due tomorrow, at the time you pick, with a **Test** button |
+| New grade alerts | A notification when a grade is posted or changed (checked every 30 minutes), with a **Test** button |
 | Calendar | Your work and the official school calendar on Alma's Calendar page |
 | Extra tabs | Extra sidebar tabs and the top bar buttons |
 | On the To Do page | Your own tasks in Upcoming Assignments |
