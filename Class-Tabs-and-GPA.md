@@ -8,7 +8,7 @@ Each class page gets a row of tabs:
 | **Dashboard** | Alma's class page as usual |
 | **Bulletin** | Class announcements |
 | **Attendance** | Your attendance for just this class |
-| **Gradebook** | Every assignment as a colored score box, with an **Updated** row showing when each grade was entered or changed |
+| **Gradebook** | Every assignment as a colored score box |
 
 ### Gradebook colors
 Green = A, light green = B, yellow = C, red = D or F. Click a box to open the assignment. You can pick a category, turn the colors off, or use **Add Assignment** to add your own task to the class.
@@ -40,3 +40,6 @@ On the **Classes** tab, a box above the class list shows your GPA on an **unweig
 - Use the checkbox in a class's Grade column to include or leave out any class. Your choices are saved.
 
 > This is an estimate from Alma's letters, not an official GPA.
+
+### Updated time
+In Alma's **Past Assignments** table on the Dashboard tab, the **Updated** column shows the time a grade was entered or changed, under the date.
