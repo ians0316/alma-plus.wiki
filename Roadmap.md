@@ -7,6 +7,7 @@ Where Alma+ is going. 📋 **See it as a board:** [Alma+ Roadmap project](https:
 ## ✅ Done
 | When | What shipped |
 |---|---|
+| Nov 23, 2026 · **v2.15.4** | Time in the assignment popup and Recently Updated Grades |
 | Nov 23, 2026 · **v2.15.3** | Time in the Past Assignments Updated column |
 | Nov 23, 2026 · **v2.15.1** | Updated time and grade in New & Updated Assignments |
 | Nov 23, 2026 · **v2.15** | New grade alerts |

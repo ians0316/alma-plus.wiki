@@ -42,4 +42,4 @@ On the **Classes** tab, a box above the class list shows your GPA on an **unweig
 > This is an estimate from Alma's letters, not an official GPA.
 
 ### Updated time
-In Alma's **Past Assignments** table on the Dashboard tab, the **Updated** column shows the time a grade was entered or changed, under the date.
+In Alma's **Past Assignments** table on the Dashboard tab, the **Updated** column shows the time a grade was entered or changed, under the date. The **Last Updated** line in the Assignment Details popup shows the time too.
