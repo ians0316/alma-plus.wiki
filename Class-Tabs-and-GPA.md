@@ -8,7 +8,7 @@ Each class page gets a row of tabs:
 | **Dashboard** | Alma's class page as usual |
 | **Bulletin** | Class announcements |
 | **Attendance** | Your attendance for just this class |
-| **Gradebook** | Every assignment as a colored score box |
+| **Gradebook** | Every assignment as a colored score box, with an **Updated** row showing when each grade was entered or changed |
 
 ### Gradebook colors
 Green = A, light green = B, yellow = C, red = D or F. Click a box to open the assignment. You can pick a category, turn the colors off, or use **Add Assignment** to add your own task to the class.
