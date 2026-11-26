@@ -26,5 +26,6 @@ If step 4 doesn't show **Install**: download `alma-plus.user.js` from the [lates
 
 ## Good to know
 - **iPad notifications:** Safari scripts can't send them, so reminders and grade alerts appear in the top right of Alma when you open it (the reminder shows if you open Alma within 3 hours after reminder time). For real notifications any time, use [[Alma Sync]]'s Google Calendar alerts.
+- **Home Screen web apps don't work.** A page added with "Add to Home Screen" opens without Safari extensions, so Alma+ can't load there. Use a Safari tab instead: press and hold the Alma tab → **Pin Tab**, or add Alma to your Safari **Favorites**.
 - **Your data is separate from Chrome.** Tasks start empty on the iPad. To move them: **Back up tasks** on the Mac, AirDrop the `.json` file, then **Restore tasks** on the iPad.
 - **Updates:** Userscripts checks for a new version of the script; you can also re-install it from the link above.
