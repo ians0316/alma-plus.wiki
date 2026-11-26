@@ -2,6 +2,7 @@
 
 **Getting started**
 - [[Install and Update]]
+- [[iPad and Safari]]
 - [[FAQ]]
 - [[Troubleshooting]]
 - [[Roadmap]]
